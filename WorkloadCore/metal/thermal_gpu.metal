@@ -1,5 +1,5 @@
 // ThermalBench - GPU workload (Metal compute shader)
-// License: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #include <metal_stdlib>
 using namespace metal;
 

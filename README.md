@@ -141,6 +141,6 @@ SwiftUI + Swift Charts · Embedded Rust Telemetry Core · C CPU Workload · Meta
 
 #### License
 
-源码 MIT License。第三方组件与图标授权详见 `LICENSE` 和 `THIRD_PARTY_NOTICES.md`。
+维护者原创代码采用 MIT + NO CLAUDE（MITNC-1.0），既有外部贡献保留 MIT 许可。第三方组件与图标授权详见 `LICENSE` 和 `THIRD_PARTY_NOTICES.md`。
 
 Built by [LEEcDiang](https://github.com/leecdiang).

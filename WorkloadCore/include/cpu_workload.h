@@ -1,5 +1,5 @@
 // ThermalBench - CPU workload engine (C/pthread)
-// License: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #ifndef CPU_WORKLOAD_H
 #define CPU_WORKLOAD_H
 

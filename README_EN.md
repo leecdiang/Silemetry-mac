@@ -141,6 +141,6 @@ Source: https://icon-sets.iconify.design/streamline-flex-color/ai-chip-robot-fla
 
 #### License
 
-Source code is released under the MIT License. Third-party components and icon licenses are detailed in `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+Original maintainer code uses MIT + NO CLAUDE (MITNC-1.0). Existing external contributions retain their MIT terms. Third-party components and icon licenses are detailed in `LICENSE` and `THIRD_PARTY_NOTICES.md`.
 
 Built by [LEEcDiang](https://github.com/leecdiang).

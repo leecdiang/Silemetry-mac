@@ -1,6 +1,6 @@
 // ThermalBench - CPU workload engine (C/pthread)
 // Performs sustained compute load using NEON FMA instructions.
-// License: MIT
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 #include "cpu_workload.h"
 #include <pthread.h>
 #include <pthread/qos.h>
