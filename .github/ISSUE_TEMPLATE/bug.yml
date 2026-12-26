@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove device serial numbers, usernames, file paths and unrelated sensor logs.
+        For security issues, [report privately](https://github.com/leecdiang/Silemetry-mac/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: App version, macOS version and Apple chip family
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Identify the affected metric or view. Include the units and a short redacted example.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
